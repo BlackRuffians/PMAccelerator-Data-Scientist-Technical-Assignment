@@ -1,5 +1,7 @@
 # Weather trend forecasting (PM Accelerator — Data Science assessment)
 
+*Repository:* [PMAccelerator-Data-Scientist-Technical-Assignment](https://github.com/BlackRuffians/PMAccelerator-Data-Scientist-Technical-Assignment)
+
 This project fulfills **Basic and Advanced** requirements for the *Tech Assessment: Weather Trend Forecasting*: cleaning and preprocessing, EDA (temperature and precipitation), **`last_updated`–based** forecasting with metrics, **IsolationForest anomaly detection**, **multiple models plus a mean ensemble**, and **climate, air quality, feature importance (RF + permutation), spatial, and geographic** analyses.
 
 ## PM Accelerator (mission)
