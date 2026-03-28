@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weather forecasting — PM Accelerator (Basic + Advanced)</title>
+  <style>
+    body { font-family: Georgia, serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; line-height: 1.5; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.15rem; margin-top: 2rem; }
+    .mission { background: #f4f6f8; padding: 1rem 1.25rem; border-left: 4px solid #2563eb; }
+    figure { margin: 1rem 0; }
+    figcaption { font-size: 0.9rem; color: #444; }
+    img { max-width: 100%; height: auto; border: 1px solid #ddd; }
+    code { background: #eee; padding: 0.1em 0.35em; }
+  </style>
+</head>
+<body>
+  <h1>Weather trend forecasting (Basic + Advanced)</h1>
+  <p>Run <code>python main.py</code> to refresh charts in <code>outputs/</code>. Tables: <code>forecast_metrics.csv</code>, <code>forecast_model_comparison.csv</code>, <code>anomaly_detection_summary.csv</code>.</p>
+
+  <h2>PM Accelerator mission</h2>
+  <div class="mission">
+    <p><strong>PM Accelerator</strong> offers product management training and career services. Through the non-profit <strong>PMA KIDS</strong>, it aims to provide <strong>free product management education</strong> to teenagers from underserved families, reduce financial barriers, and advance <strong>educational fairness</strong>, with a long-term goal of <strong>200 schools worldwide over the next 20 years</strong> to empower young people and support diversity in tech.</p>
+    <p>Source: <a href="https://pmaccelerator.io/">pmaccelerator.io</a></p>
+  </div>
+
+  <h2>Basic EDA and baseline forecast</h2>
+  <figure>
+    <img src="outputs/eda_temperature_hist.png" alt="Temperature distribution" />
+    <figcaption>Temperature (°C) distribution</figcaption>
+  </figure>
+  <figure>
+    <img src="outputs/eda_precipitation_hist.png" alt="Precipitation distribution" />
+    <figcaption>Precipitation (log1p mm)</figcaption>
+  </figure>
+  <figure>
+    <img src="outputs/eda_temp_precip_timeseries.png" alt="Daily aggregates" />
+    <figcaption>Daily means from <code>last_updated</code></figcaption>
+  </figure>
+  <figure>
+    <img src="outputs/eda_correlation_heatmap.png" alt="Correlation heatmap" />
+    <figcaption>Numeric feature correlations</figcaption>
+  </figure>
+  <figure>
+    <img src="outputs/forecast_test_fit.png" alt="Forecast vs actual" />
+    <figcaption>Baseline Ridge — test window</figcaption>
+  </figure>
+
+  <h2>Advanced: ensemble and analyses</h2>
+  <figure>
+    <img src="outputs/forecast_ensemble_comparison.png" alt="Ensemble comparison" />
+    <figcaption>Multi-model test window + mean ensemble + validation-weighted ensemble (purple dash)</figcaption>
+  </figure>
+  <figure>
+    <img src="outputs/advanced_anomaly_temp_humidity.png" alt="Anomalies" />
+    <figcaption>IsolationForest — temp vs humidity</figcaption>
+  </figure>
+  <figure>
+    <img src="outputs/advanced_climate_by_continent.png" alt="Climate by continent" />
+    <figcaption>Monthly mean °C by continent</figcaption>
+  </figure>
+  <figure>
+    <img src="outputs/advanced_air_quality_correlation.png" alt="Air quality correlation" />
+    <figcaption>Air quality vs weather (when column present)</figcaption>
+  </figure>
+  <figure>
+    <img src="outputs/advanced_feature_importance_rf.png" alt="RF importance" />
+    <figcaption>RandomForest feature importance</figcaption>
+  </figure>
+  <figure>
+    <img src="outputs/advanced_feature_importance_permutation.png" alt="Permutation importance" />
+    <figcaption>Permutation importance</figcaption>
+  </figure>
+  <figure>
+    <img src="outputs/advanced_spatial_temp_hexbin.png" alt="Spatial hexbin" />
+    <figcaption>Spatial hexbin of mean temperature</figcaption>
+  </figure>
+  <figure>
+    <img src="outputs/advanced_geo_temp_by_country.png" alt="Country boxplots" />
+    <figcaption>Temperature by country</figcaption>
+  </figure>
+</body>
+</html>
